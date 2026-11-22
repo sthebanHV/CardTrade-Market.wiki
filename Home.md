@@ -10,10 +10,9 @@
 
 [Abrir el mapa de historias de usuario en Miro](https://miro.com/app/board/uXjVELeFZ7k=/)
 
-El mapa presenta primero a los usuarios y su contexto. Luego organiza los 8 módulos como épicas, los requisitos como actividades y las 47 historias aprobadas en Release 1.
+Los personajes identifican a los usuarios de cada módulo. En una sola franja horizontal se muestran las 8 épicas, sus actividades y las 47 historias de Release 1.
 
-<img width="1155" height="1094" alt="image" src="https://github.com/user-attachments/assets/489b54ba-ccc5-4cdc-94ee-2ac9fcad1b19" />
-
+[![Mapa horizontal de CardTrade Market con personajes, épicas, actividades y 47 historias](https://github.com/user-attachments/assets/cd8f75dd-a465-41b3-a1ef-3ff2bb345434)](https://github.com/user-attachments/assets/cd8f75dd-a465-41b3-a1ef-3ff2bb345434)
 
 # Mapa del documento
 
