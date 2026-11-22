@@ -4,7 +4,7 @@
 
 * **email:** stheban.hoyoscampusucc.edu.co
 
-* **Descripción:** este wiki documenta el análisis y la especificación de los requerimientos del proyecto **CardTrade Market**, una plataforma web para la compra y venta de cartas coleccionables, desarrollada dentro de la asignatura Ingeniería de Requisitos del Programa de Ingeniería de Software. La documentación se estructura según la norma IEEE 830 y contempla 47 historias de usuario (HU_01 a HU_47) gestionadas como issues del repositorio.
+* **Descripción:** este wiki documenta el análisis y la especificación de los requerimientos del proyecto **CardTrade Market**, una plataforma web para la compra y venta de cartas coleccionables, desarrollada dentro de la asignatura Diseño de Software del Programa de Ingeniería de Software. La documentación se estructura según la norma IEEE 830 y contempla 47 historias de usuario (HU_01 a HU_47) gestionadas como issues del repositorio.
 
 # Mapa de historias de usuario
 
