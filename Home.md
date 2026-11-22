@@ -8,9 +8,12 @@
 
 # Mapa de historias de usuario
 
-* **Enlace del mapa:** no definido por el autor; se agregará en este punto el enlace al mapa de historias de usuario (p. ej., tablero de Miro).
+[Abrir el mapa de historias de usuario en Miro](https://miro.com/app/board/uXjVELeFZ7k=/)
 
-* **Imagen del mapa:** pendiente de agregar por el autor.
+El mapa presenta primero a los usuarios y su contexto. Luego organiza los 8 módulos como épicas, los requisitos como actividades y las 47 historias aprobadas en Release 1.
+
+<img width="1155" height="1094" alt="image" src="https://github.com/user-attachments/assets/489b54ba-ccc5-4cdc-94ee-2ac9fcad1b19" />
+
 
 # Mapa del documento
 
