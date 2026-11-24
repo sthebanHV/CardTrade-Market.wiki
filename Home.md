@@ -30,3 +30,4 @@ Los personajes identifican a los usuarios de cada módulo. En una sola franja ho
 | Página | Contenido |
 |--------|-----------|
 | [MongoDB: guía de consultas](MongoDB-Consultas) | Conexión a Atlas (mongosh, VS Code, Data Explorer), modelo de datos y consultas de exploración, auditoría y reporting |
+| [Vistas de arquitectura](Vistas-de-arquitectura) | Diagramas del sistema (contexto, funcional, clases, desarrollo, despliegue) en imágenes embebidas |
