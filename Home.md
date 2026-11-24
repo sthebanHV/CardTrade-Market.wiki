@@ -24,3 +24,9 @@ Los personajes identifican a los usuarios de cada módulo. En una sola franja ho
 | [4. Características del sistema](4.-Características-del-sistema) | Módulos funcionales y listado de las 47 historias de usuario aprobadas |
 | [5. Requerimientos no funcionales](5.-Requerimientos-no-funcionales) | Objetivos de negocio, seguridad, restricciones de tecnología, atributos de calidad y escenarios |
 | [6. Modelo de dominio y análisis UML](6.-Modelo-de-dominio-y-análisis-UML) | Clases, atributos, métodos, relaciones, enumeraciones, reglas de negocio y trazabilidad con las HU |
+
+# Anexo técnico
+
+| Página | Contenido |
+|--------|-----------|
+| [MongoDB: guía de consultas](MongoDB-Consultas) | Conexión a Atlas (mongosh, VS Code, Data Explorer), modelo de datos y consultas de exploración, auditoría y reporting |
